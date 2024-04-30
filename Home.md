@@ -3,7 +3,7 @@
 ##  Graphical User Interface Documentation
 
 ### How to use it:
-1. When the GUI opens it will open on the 'Project overview page' 
+1. When the GUI opens it will open on the 'Project overview' page.
 2. To view the information regarding the re-analysis of the original analysis, click the 'Original Analysis' tab in the side bar. 
  * here you will see a drop down menu asking which analysis results you would like to see. 
    * select 'Clusters' to see the clustering results from the reanalysis
