@@ -13,7 +13,7 @@
 * if you scroll to the bottom of the screen you will find a box asking you to enter a gene name.
   * Enter the gene symbol of the gene of your interest
   * Click the Submit button
-  * A plotly graph will be outputted that shows the expression of the specified gene in every sample. 
+  * A plotly graph will be outputted that shows the expression of the specified gene in every sample. Please NOTE: the plotly graph make take a few minutes to be plotted and printed to the screen. Please be patient after you press the Submit button
     * if you hover your mouse over one of the plots in the graph it will show you the Gene, sample and the expression level in a pop out box
     * you can also zoom in and out on the graph
     * you can use the small ribbons on the corner to show information for the sample near your selection
